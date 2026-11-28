@@ -1,0 +1,17 @@
+{
+  "features": [
+    "Dependents",
+    "Education",
+    "Self_Employed",
+    "ApplicantIncome",
+    "CoapplicantIncome",
+    "LoanAmount",
+    "Loan_Amount_Term",
+    "Credit_History",
+    "Property_Area"
+  ],
+  "positive_class": "Approved",
+  "model": "Logistic Regression",
+  "sklearn_version": "1.9.1",
+  "threshold_policy": "estimator default"
+}

@@ -1,0 +1,4 @@
+model,engineered,cv_f1,parameters
+Logistic Regression,False,0.8714140582662843,"{'model__class_weight': None, 'model__C': 0.1}"
+Gradient Boosting,True,0.869912954513525,"{'model__subsample': 1.0, 'model__n_estimators': 50, 'model__max_depth': 1, 'model__learning_rate': 0.05}"
+SVM,True,0.8662207235335746,"{'model__gamma': 'scale', 'model__class_weight': None, 'model__C': 1}"
